@@ -4,11 +4,11 @@ Welcome to Storra's GitHub organisation.
 
 ## About Us
 
-[Storra](https://getstorra.com) is the impact marketplace where brands fund real stories, creators tell them, and charities benefit from them.
+[Storra](https://getstorra.com) is a personal AI agent for rising creators.
 
-People remember stories, not ads. Charities are the largest untapped source of powerful stories on earth - real people, real stakes, real transformation. We bring brands, creators, and charities together so the most commercially powerful thing a brand can do is also the most meaningful: fund a real story where their product is the reason the transformation happens.
+Built for creators under 50K, it works in WhatsApp: it plans your content, keeps you on track and applies for paid work. The agent is invite-only for now.
 
-20,000+ charities. 50,000+ creators. One marketplace turning marketing budgets into measurable impact.
+We're also building for [talent managers](https://getstorra.com/managers), so they can understand and look after their whole roster. Brands get a workspace for creator campaigns.
 
 ## AI-First Engineering
 
@@ -16,7 +16,7 @@ We're an AI-first engineering team, leveraging AI tools throughout our developme
 
 - **Claude Code** for AI-assisted coding
 - **Spec Kit** for spec-driven feature development
-- **Gemini** and **Ollama Cloud** powering our production story-generation pipeline
+- **Gemini** powering our creator agent and story pipelines
 
 ## Our Tech Stack
 
@@ -34,7 +34,7 @@ We're an AI-first engineering team, leveraging AI tools throughout our developme
 - Cloudflare Workers for edge services (geolocation, proxies)
 
 **AI & Video**
-- Google Gemini (primary), Ollama Cloud (secondary)
+- Google Gemini
 - Remotion for programmatic video rendering
 
 **Agents & Automation**
